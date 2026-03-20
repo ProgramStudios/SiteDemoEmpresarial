@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #0f0f0f;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ccc;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+    background: linear-gradient(120deg, #000, #1c1c1c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    opacity: 0.7;
+    margin-bottom: 25px;
+}
+
+/* BOTÃO */
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(120deg, #25d366, #1ebe5d);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(37,211,102,0.3);
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.servicos {
+    background: white;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.card {
+    background: #111;
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* HIGHLIGHT */
+
+.highlight {
+    background: linear-gradient(120deg, #111, #000);
+    color: white;
+}
+
+.highlight p {
+    opacity: 0.7;
+    margin-top: 10px;
+}
+
+/* SOBRE */
+
+.sobre {
+    background: white;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* CONTATO */
+
+.contato {
+    background: #0f0f0f;
+    color: white;
+}
+
+.contato h2 {
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: black;
+    color: #777;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    nav {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
